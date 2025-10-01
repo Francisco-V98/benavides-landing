@@ -1,0 +1,29 @@
+{
+  "name": "benavides-landing",
+  "version": "1.0.0",
+  "description": "Landing page for Benavides Asociados - Spanish tax experts for non-residents",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve . -p 3000",
+    "dev": "npx live-server --port=3000 --open=/index.html",
+    "build": "echo 'No build process needed for static site'",
+    "test": "echo 'No tests specified'"
+  },
+  "keywords": [
+    "landing-page",
+    "spanish-tax",
+    "non-resident",
+    "benavides-asociados",
+    "responsive",
+    "bilingual"
+  ],
+  "author": "Benavides Asociados",
+  "license": "UNLICENSED",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
